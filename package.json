@@ -1,0 +1,25 @@
+{
+  "name": "universe-explorer",
+  "version": "1.0.0",
+  "description": "An interactive cosmic exploration website with Express backend",
+  "main": "app.js",
+  "scripts": {
+    "start": "node app.js",
+    "dev": "nodemon app.js"
+  },
+  "dependencies": {
+    "express": "^4.18.2"
+  },
+  "devDependencies": {
+    "nodemon": "^3.0.1"
+  },
+  "keywords": [
+    "express",
+    "universe",
+    "cosmic",
+    "astronomy",
+    "api"
+  ],
+  "author": "Smarika and Aayush",
+  "license": "MIT"
+}

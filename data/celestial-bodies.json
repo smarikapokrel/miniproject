@@ -1,0 +1,68 @@
+[
+  {
+    "id": 1,
+    "name": "Andromeda Galaxy",
+    "type": "Spiral Galaxy",
+    "distance": "2.5 million light-years",
+    "diameter": "220,000 light-years",
+    "discoveryYear": 964,
+    "description": "The nearest major galaxy to the Milky Way, on a collision course with our galaxy in about 4.5 billion years.",
+    "image": "andromeda.jpg",
+    "funFact": "Contains approximately one trillion stars"
+  },
+  {
+    "id": 2,
+    "name": "Orion Nebula",
+    "type": "Diffuse Nebula",
+    "distance": "1,344 light-years",
+    "diameter": "24 light-years",
+    "discoveryYear": 1610,
+    "description": "A stellar nursery where new stars are being born, visible to the naked eye in the Orion constellation.",
+    "image": "orion.jpg",
+    "funFact": "One of the most photographed objects in space"
+  },
+  {
+    "id": 3,
+    "name": "Black Hole Cygnus X-1",
+    "type": "Stellar Black Hole",
+    "distance": "6,070 light-years",
+    "diameter": "300 km",
+    "discoveryYear": 1964,
+    "description": "One of the first black holes discovered and among the strongest X-ray sources seen from Earth.",
+    "image": "cygnus.jpg",
+    "funFact": "Mass is about 14.8 times that of our Sun"
+  },
+  {
+    "id": 4,
+    "name": "Pillars of Creation",
+    "type": "Interstellar Gas Clouds",
+    "distance": "6,500-7,000 light-years",
+    "diameter": "4-5 light-years",
+    "discoveryYear": 1995,
+    "description": "Elephant trunks of interstellar gas and dust in the Eagle Nebula, famous from Hubble Telescope images.",
+    "image": "pillars.jpg",
+    "funFact": "Already destroyed by supernova 6,000 years ago, but light hasn't reached us yet"
+  },
+  {
+    "id": 5,
+    "name": "Crab Nebula",
+    "type": "Supernova Remnant",
+    "distance": "6,500 light-years",
+    "diameter": "11 light-years",
+    "discoveryYear": 1054,
+    "description": "Result of a supernova recorded by Chinese astronomers in 1054 AD, with a pulsar at its center.",
+    "image": "crab.jpg",
+    "funFact": "Expanding at 1,500 km per second"
+  },
+  {
+    "id": 6,
+    "name": "Sombrero Galaxy",
+    "type": "Spiral Galaxy",
+    "distance": "31 million light-years",
+    "diameter": "49,000 light-years",
+    "discoveryYear": 1781,
+    "description": "Unusual galaxy with a bright nucleus, large central bulge, and prominent dust lane in its disk.",
+    "image": "sombrero.jpg",
+    "funFact": "Contains roughly 100 billion stars"
+  }
+]
